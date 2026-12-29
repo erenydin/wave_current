@@ -1,23 +1,17 @@
-# Dalga Kartpostalı (prototip)
+# Wave Queue
 
-Konveyöre renkli dalga yolla, kumu yıka, altındaki kartpostalı ortaya çıkar.
-Yıkanan kumun üstündekiler aşağı akar.
+Dalgalarla kumu taşıyıp hedef resmi tamamladığın mobil bulmaca prototipi (Unity).
 
-## Kurulum
-1. Unity Hub'da yeni bir 2D proje aç.
-2. Bu klasördeki `Assets`, `.gitignore` ve `README.md` dosyalarını proje köküne kopyala.
-3. Play'e bas (Game görünümü 1080x1920). Sahneye obje eklemek gerekmez.
+## Nasıl oynanır
+Bir satırı ya da sütunu kaydır. Dalga o sıradaki kumu bir kare taşır.
+Hamlelerin bitmeden üstteki resmin aynısını yap.
 
-## Bölüm yapma
-Resmi `Assets` içine at, `Tools > Level Editor` aç, resmi seç, "Üret ve kaydet".
+## Özellikler
+- Engeller: kaya, halatlı satır
+- Booster: +5 Dalga, Usta Dalga
+- Level editor: `Tools > Level Editor`
 
-## Şu anki kapsam
-Temel dalga, kum akışı, 5 kıyı yuvası, konveyör sınırı, level editor, çözücü.
-JSON'u olmayan bölümlerde deneme resmi üretilir.
-Çözücü dalgaların tek tek gönderildiğini varsayar.
+## Araçlar
+Unity. Kodlar Claude (AI) desteğiyle yazıldı.
 
-## Sonraki adımlar
-Gizli ve bağlı dalgalar, ıslak kum, albüm, ses ve efektler.
-
-## AI kullanımı ve süre
-İlk kod sürümü Claude ile hazırlandı. Süre: (doldur)
+© 2026 Eren. Tüm hakları saklıdır.
